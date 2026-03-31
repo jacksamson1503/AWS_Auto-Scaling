@@ -49,7 +49,7 @@ Configured a Launch Template with:
 - Security group  
 - Key pair  
 
-👉 Used by Auto Scaling Group to create new EC2 instances  
+Used by Auto Scaling Group to create new EC2 instances  
 
 ---
 
@@ -95,25 +95,28 @@ Configured a Launch Template with:
 
 ---
 
-##  Key Learnings
-
-- High availability architecture on AWS  
-- Auto Scaling based on real-time metrics  
-- Load balancing concepts  
-- Infrastructure automation using Launch Templates  
-
 ---
 
 ## Screenshots
 
-> Add your screenshots inside an `images/` folder in your repo
+### EC2 Instances
 
-```markdown
 <img width="1906" height="763" alt="Auto scaling EC2" src="https://github.com/user-attachments/assets/66d058e7-f51b-4883-a61e-f92ffb3eaf2e" />
+
+### Target Groups
+
 <img width="1882" height="772" alt="Auto Scaling Target Groups" src="https://github.com/user-attachments/assets/f3797b24-2b9b-4768-ac56-72b553f63020" />
+
+### Launh Templets
 <img width="1898" height="762" alt="Auto Scaling Launch Templete" src="https://github.com/user-attachments/assets/67798b6c-62e9-4ba9-9c2f-82510dfd69cb" />
+
+### Load Balancing
 <img width="1868" height="802" alt="Auto Scaling Load Balancer" src="https://github.com/user-attachments/assets/5be1b5cb-0589-41c5-b300-23070ea1020e" />
+
+### Auto Scaling Groups
 <img width="1915" height="732" alt="Auto scaling " src="https://github.com/user-attachments/assets/ff75e74d-0832-4c9b-a87f-2d7d74f0092d" />
+
+### Final Output
 <img width="1907" height="990" alt="auto scalling 1" src="https://github.com/user-attachments/assets/7700e424-96c0-48fd-b639-4e3c2cff92aa" />
 
 
@@ -122,6 +125,6 @@ Configured a Launch Template with:
 
 
 
-```
+
 
 ---
